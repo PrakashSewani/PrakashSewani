@@ -13,7 +13,7 @@
 
 <p align="center">
 <!-- dyn:stamp -->
-<sub>Part <code>PS-94</code>, revision <code>001</code>, recalibrated 29 Nov 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
+<sub>Part <code>PS-94</code>, revision <code>002</code>, recalibrated 29 Nov 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
 <!-- /dyn:stamp -->
 </p>
 
@@ -52,10 +52,10 @@ Everything in these repos started as a problem I had. None of it is a demo.
 ### On the bench
 
 <!-- dyn:bench -->
-<a href="https://github.com/PrakashSewani/dev-rig">
+<a href="https://github.com/PrakashSewani/Class-Spy">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/bench-light.svg">
-  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: dev-rig. Portable AI dev environments. Sync tools and configs, launch with one command. Beside it, the latest public commits.">
+  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: Class-Spy. Hover a class, see where the CSS lives. Live on the VS Code Marketplace. Beside it, the latest public commits.">
 </picture>
 </a>
 <!-- /dyn:bench -->
@@ -105,6 +105,7 @@ I'm open to collaborations and project ideas, and the stranger the better. Write
 <!-- dyn:revisions -->
 | Rev | Date | Change |
 | :-- | :-- | :-- |
+| `002` | 29 Nov 2026 | Hardware change. Measured 1,221 events (+1). Unit under test: Class-Spy. Field note 11. Fault on the state link, recovered. |
 | `001` | 29 Nov 2026 | Initial release. Measured 1,220 events. Unit under test: dev-rig. Field note 5. Fault on the events link, recovered. |
 <!-- /dyn:revisions -->
 

@@ -1,10 +1,15 @@
 {
-  "rev": 1,
-  "lastUut": "DR-05",
-  "lastNote": 4,
-  "lastFault": 2,
-  "lastTotal": 1220,
+  "rev": 2,
+  "lastUut": "CS-01",
+  "lastNote": 10,
+  "lastFault": 3,
+  "lastTotal": 1221,
   "history": [
+    {
+      "rev": "002",
+      "date": "29 Nov 2026",
+      "summary": "Hardware change. Measured 1,221 events (+1). Unit under test: Class-Spy. Field note 11. Fault on the state link, recovered."
+    },
     {
       "rev": "001",
       "date": "29 Nov 2026",
