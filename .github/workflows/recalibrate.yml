@@ -1,0 +1,48 @@
+name: Recalibrate datasheet
+
+# Mon / Wed / Fri at 05:23 UTC: re-measure, redraw, cut a new revision.
+on:
+  schedule:
+    - cron: '23 5 * * 1,3,5'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'assets/fonts/**'
+      - '.github/workflows/recalibrate.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recalibrate
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Build every panel and the README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/build.mjs
+
+      - name: Commit the new revision
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          rev=$(node -p "String(require('./data/state.json').rev).padStart(3,'0')")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data README.md
+          git commit -m "chore(datasheet): rev ${rev}"
+          git push

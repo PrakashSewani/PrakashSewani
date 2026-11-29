@@ -1,0 +1,14 @@
+{
+  "rev": 1,
+  "lastUut": "DR-05",
+  "lastNote": 4,
+  "lastFault": 2,
+  "lastTotal": 1220,
+  "history": [
+    {
+      "rev": "001",
+      "date": "29 Nov 2026",
+      "summary": "Initial release. Measured 1,220 events. Unit under test: dev-rig. Field note 5. Fault on the events link, recovered."
+    }
+  ]
+}

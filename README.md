@@ -1,91 +1,111 @@
-<div align="center">
-  <img src="./assets/hero.svg" width="820" alt="Terminal typing: prakash sewani — senior software engineer — industrial automation · iot · edge · rust · go" />
-</div>
-
-<h3 align="center">Software from the sensor to the screen.</h3>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-dark.svg" width="100%" alt="Datasheet cover for part PS-94: Prakash Sewani, software engineer, sensor to screen. An oscilloscope plots real daily GitHub activity.">
+</picture>
 
 <p align="center">
-  <a href="https://prakashsewani.com"><img src="https://img.shields.io/badge/Website-prakashsewani.com-1f2937?style=flat-square&logo=googlechrome&logoColor=f59e0b" alt="Website"></a>
-  <a href="mailto:prakashsewani1994@gmail.com"><img src="https://img.shields.io/badge/Email-prakashsewani1994%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=PrakashSewani.class-spy"><img src="https://img.shields.io/badge/Marketplace-Class--Spy-1f2937?style=flat-square" alt="VS Code Marketplace"></a>
+  <a href="https://prakashsewani.com"><b>prakashsewani.com</b></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:prakashsewani1994@gmail.com">prakashsewani1994@gmail.com</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://marketplace.visualstudio.com/items?itemName=PrakashSewani.class-spy">Class-Spy on the Marketplace</a>
 </p>
 
----
+<p align="center">
+<!-- dyn:stamp -->
+<sub>Part <code>PS-94</code>, revision <code>001</code>, recalibrated 29 Nov 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
+<!-- /dyn:stamp -->
+</p>
 
-I build things for machines, mostly on my own time. The domain I live in is **industrial automation, IoT and edge** — device data, links that drop, and software that has to keep telling the truth when nobody is watching. It's a good place to learn what *"it works"* actually means.
+&nbsp;
 
-Everything here started as a problem I had. Nothing is a demo.
+### About
 
----
+I build software for machines, mostly on my own time. My field is **industrial automation, IoT and edge**: device data, links that drop, and software that has to keep telling the truth when nobody is watching. It's a good place to learn what *"it works"* actually means.
 
-### What my repos say about me
+Everything in these repos started as a problem I had. None of it is a demo.
 
-<div align="center">
-  <img src="./assets/thinking.svg" width="880" alt="Local first, spec before code, small tools, still playful" />
-</div>
+&nbsp;
 
-Open any four of my repos and the same four things turn up. It isn't a strategy — it's just how I like building.
+### From sensor to screen
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/chain-light.svg">
+  <img src="./assets/chain-dark.svg" width="100%" alt="Block diagram from sensor to screen: Sense, Edge, Transport, Service, Surface, all on a platform rail of Docker, Kubernetes, Terraform, AWS, Azure, GitHub Actions and Linux.">
+</picture>
 
-### Two I'd show you first
+<sub>Where my work sits, left to right. Each build breaks one link at random and shows the recovery, because recovering is the real job.</sub>
 
-**Class-Spy** · <sub>live on the VS Code Marketplace</sub>
+&nbsp;
 
-Hover any class string and see where the CSS actually lives: definitions grouped by file, Tailwind utilities decoded, SCSS `&` nesting resolved, unknown classes flagged, and missing rules created in place. Framework-aware across HTML, React, Vue, Svelte, Astro and Angular, with a workspace index that stays live as files change.
+### Characteristics
 
-`TypeScript` `VS Code API` `AST` — [source](https://github.com/PrakashSewani/Class-Spy)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/specs-light.svg">
+  <img src="./assets/specs-dark.svg" width="100%" alt="Twelve months of public GitHub activity as a datasheet table, with a dot-matrix figure of daily activity.">
+</picture>
 
-**episode-roulette**
+<sub>Measured from the GitHub API at build time. Plenty of my work lives in private repositories, so treat every figure as a minimum.</sub>
 
-A 🎲 Random Episode button inside Netflix and Prime Video. It discovers every episode across every season, picks one with equal odds, and starts playback as if you'd clicked it yourself. No APIs, no server, no account — and it refuses to randomise a catalog it couldn't fully discover.
+&nbsp;
 
-`TypeScript` `MV3` `Safari` — [source](https://github.com/PrakashSewani/episode-roulette)
+### On the bench
 
----
+<!-- dyn:bench -->
+<a href="https://github.com/PrakashSewani/dev-rig">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bench-light.svg">
+  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: dev-rig. Portable AI dev environments. Sync tools and configs, launch with one command. Beside it, the latest public commits.">
+</picture>
+</a>
+<!-- /dyn:bench -->
 
-The rest is in the [repos](https://github.com/PrakashSewani?tab=repositories) — terminal tools, a gateway, a few extensions, and some things built purely because something annoyed me. Poke around; that's the honest picture.
+<sub>One part from the catalogue is drawn at random on every build. Click the bench to open it.</sub>
 
-**Want to build something?** I'm open to collaborations and project ideas, the stranger the better. Reach out and tell me what you're thinking.
+&nbsp;
 
----
+### Parts
 
-### Tools I reach for
+| Part | Name | What it does | Built with |
+| :-- | :-- | :-- | :-- |
+| `CS-01` | **[Class-Spy](https://github.com/PrakashSewani/Class-Spy)** | Hover a class string and see where the CSS lives. Tailwind decoded, SCSS nesting resolved, missing rules created in place. [Live on the Marketplace.](https://marketplace.visualstudio.com/items?itemName=PrakashSewani.class-spy) | TypeScript, VS Code API, AST |
+| `ER-02` | **[episode-roulette](https://github.com/PrakashSewani/episode-roulette)** | A random-episode button inside Netflix and Prime Video. Discovers every season, picks with equal odds, and refuses to shuffle a catalogue it couldn't fully read. | TypeScript, MV3, Safari |
+| `JF-03` | **[jury-forge](https://github.com/PrakashSewani/jury-forge)** | Self-hostable, bring-your-own-key AI code review as a GitHub App, with agentic reviewers. | TypeScript |
+| `NR-04` | **[NexusRelay](https://github.com/PrakashSewani/NexusRelay)** | One API in front of many LLM providers: routing, keys, RBAC, budgets, analytics, observability. | Go |
+| `DR-05` | **[dev-rig](https://github.com/PrakashSewani/dev-rig)** | Portable AI dev environments. Sync tools, configs, skills and agents across machines, then launch with one command. | Rust |
+| `DM-06` | **[dormant-macos](https://github.com/PrakashSewani/dormant-macos)** | Clean, archive and restore local workspaces without losing a repository. Ships through its own Homebrew tap. | Swift |
+| `VL-07` | **[veil](https://github.com/PrakashSewani/veil)** | Stops secrets from leaking on screen while you stream. | C# |
+| `GV-08` | **[git-vacuum](https://github.com/PrakashSewani/git-vacuum)** | Finds every repository you own or touch and mirrors it locally. | Rust |
+| `RS-09` | **[rstats-cli](https://github.com/PrakashSewani/rstats-cli)** | A minimal system monitor for the terminal. | Rust |
+| `DS-10` | **[DoneSignal](https://github.com/PrakashSewani/DoneSignal)** | Plays a sound when your agent, build or script finishes, so you can stop watching terminals. | JavaScript |
+| `WR-11` | **[works-after-reinstall](https://github.com/PrakashSewani/works-after-reinstall)** | Automates a Windows setup so everything works after a reinstall. | Rust |
+| `AD-12` | **[algorithm-desk](https://github.com/PrakashSewani/algorithm-desk)** | A local C#, Python and Java compiler for practising algorithms, one file at a time. | TypeScript |
 
-**Languages**
+<sub>The rest are in [the repositories](https://github.com/PrakashSewani?tab=repositories): templates, a gateway, a few extensions, and some things built purely because something annoyed me.</sub>
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+&nbsp;
 
-**Edge, industrial & realtime**
+### Field notes
 
-![Modbus](https://img.shields.io/badge/Modbus-1f2937?style=flat-square) ![WebSockets](https://img.shields.io/badge/WebSockets-1f2937?style=flat-square) ![Server-Sent Events](https://img.shields.io/badge/streaming-SSE-1f2937?style=flat-square) ![Event-driven](https://img.shields.io/badge/design-event--driven-1f2937?style=flat-square) ![Observability](https://img.shields.io/badge/telemetry-observability-1f2937?style=flat-square) ![Local-first](https://img.shields.io/badge/runtime-local--first-1f2937?style=flat-square)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/note-light.svg">
+  <img src="./assets/note-dark.svg" width="100%" alt="A field note: one engineering principle, rotated on every build.">
+</picture>
 
-**Platform & cloud**
+&nbsp;
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+### Get in touch
 
-**Data & transport**
+I'm open to collaborations and project ideas, and the stranger the better. Write to **[prakashsewani1994@gmail.com](mailto:prakashsewani1994@gmail.com)** and tell me what you're thinking. My work history, résumé and the professional side live at **[prakashsewani.com](https://prakashsewani.com)**. This page is just what I make.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![REST](https://img.shields.io/badge/API-REST-1f2937?style=flat-square)
+&nbsp;
 
-**Surfaces**
+### Revision history
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Microfrontends](https://img.shields.io/badge/architecture-microfrontends-1f2937?style=flat-square)
+<!-- dyn:revisions -->
+| Rev | Date | Change |
+| :-- | :-- | :-- |
+| `001` | 29 Nov 2026 | Initial release. Measured 1,220 events. Unit under test: dev-rig. Field note 5. Fault on the events link, recovered. |
+<!-- /dyn:revisions -->
 
----
-
-### Numbers
-
-<div align="center">
-  <img src="./assets/stats.svg" width="880" alt="Twelve months of public activity: contributions, commits, pull requests across repositories, plus a weekly contribution chart" />
-</div>
-
-<sub>Public repos only — plenty of my work lives in private ones, so read these as a floor, not a ceiling. The panel is generated from the GitHub API by [`scripts/generate-stats.mjs`](./scripts/generate-stats.mjs) and refreshed weekly, so nothing here depends on a third-party image service.</sub>
-
----
-
-<div align="center">
-  <b>Take whatever is useful.</b><br/>
-  <sub>Work history, résumé and the professional side live at <a href="https://prakashsewani.com">prakashsewani.com</a> — this page is just what I make.</sub><br/><br/>
-  <a href="mailto:prakashsewani1994@gmail.com">prakashsewani1994@gmail.com</a> · <a href="https://github.com/PrakashSewani?tab=repositories">all repositories</a>
-</div>
+<sub>This page rebuilds itself every Monday, Wednesday and Friday. [`scripts/build.mjs`](./scripts/build.mjs) measures public activity, draws the next part and field note, injects a fault, and redraws every panel in both themes. Nothing comes from a third-party image service.</sub>
