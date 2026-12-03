@@ -13,7 +13,7 @@
 
 <p align="center">
 <!-- dyn:stamp -->
-<sub>Part <code>PS-94</code>, revision <code>003</code>, recalibrated 30 Nov 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
+<sub>Part <code>PS-94</code>, revision <code>004</code>, recalibrated 03 Dec 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
 <!-- /dyn:stamp -->
 </p>
 
@@ -52,10 +52,10 @@ Everything in these repos started as a problem I had. None of it is a demo.
 ### On the bench
 
 <!-- dyn:bench -->
-<a href="https://github.com/PrakashSewani/works-after-reinstall">
+<a href="https://github.com/PrakashSewani/episode-roulette">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/bench-light.svg">
-  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: works-after-reinstall. Rebuild a Windows machine so everything just works after a reinstall. Beside it, the latest public commits.">
+  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: episode-roulette. A fair random-episode button inside Netflix and Prime Video. Beside it, the latest public commits.">
 </picture>
 </a>
 <!-- /dyn:bench -->
@@ -105,6 +105,7 @@ I'm open to collaborations and project ideas, and the stranger the better. Write
 <!-- dyn:revisions -->
 | Rev | Date | Change |
 | :-- | :-- | :-- |
+| `004` | 03 Dec 2026 | Scheduled recalibration. Measured 1,288 events (+0). Unit under test: episode-roulette. Field note 5. Fault on the state link, recovered. |
 | `003` | 30 Nov 2026 | Scheduled recalibration. Measured 1,288 events (+67). Unit under test: works-after-reinstall. Field note 6. Fault on the events link, recovered. |
 | `002` | 29 Nov 2026 | Hardware change. Measured 1,221 events (+1). Unit under test: Class-Spy. Field note 11. Fault on the state link, recovered. |
 | `001` | 29 Nov 2026 | Initial release. Measured 1,220 events. Unit under test: dev-rig. Field note 5. Fault on the events link, recovered. |

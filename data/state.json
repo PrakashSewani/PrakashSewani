@@ -1,10 +1,15 @@
 {
-  "rev": 3,
-  "lastUut": "WR-11",
-  "lastNote": 5,
-  "lastFault": 2,
+  "rev": 4,
+  "lastUut": "ER-02",
+  "lastNote": 4,
+  "lastFault": 3,
   "lastTotal": 1288,
   "history": [
+    {
+      "rev": "004",
+      "date": "03 Dec 2026",
+      "summary": "Scheduled recalibration. Measured 1,288 events (+0). Unit under test: episode-roulette. Field note 5. Fault on the state link, recovered."
+    },
     {
       "rev": "003",
       "date": "30 Nov 2026",
