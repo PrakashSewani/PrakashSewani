@@ -1,10 +1,15 @@
 {
-  "rev": 6,
-  "lastUut": "DM-06",
-  "lastNote": 11,
-  "lastFault": 2,
-  "lastTotal": 1393,
+  "rev": 7,
+  "lastUut": "RS-09",
+  "lastNote": 3,
+  "lastFault": 3,
+  "lastTotal": 1498,
   "history": [
+    {
+      "rev": "007",
+      "date": "09 Dec 2026",
+      "summary": "Scheduled recalibration. Measured 1,498 events (+105). Unit under test: rstats-cli. Field note 4. Fault on the state link, recovered."
+    },
     {
       "rev": "006",
       "date": "07 Dec 2026",
