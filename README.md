@@ -13,7 +13,7 @@
 
 <p align="center">
 <!-- dyn:stamp -->
-<sub>Part <code>PS-94</code>, revision <code>007</code>, recalibrated 09 Dec 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
+<sub>Part <code>PS-94</code>, revision <code>008</code>, recalibrated 11 Dec 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
 <!-- /dyn:stamp -->
 </p>
 
@@ -52,10 +52,10 @@ Everything in these repos started as a problem I had. None of it is a demo.
 ### On the bench
 
 <!-- dyn:bench -->
-<a href="https://github.com/PrakashSewani/rstats-cli">
+<a href="https://github.com/PrakashSewani/jury-forge">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/bench-light.svg">
-  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: rstats-cli. A small, honest system monitor for the terminal. Beside it, the latest public commits.">
+  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: jury-forge. Self-hostable, bring-your-own-key AI code review as a GitHub App. Beside it, the latest public commits.">
 </picture>
 </a>
 <!-- /dyn:bench -->
@@ -105,11 +105,11 @@ I'm open to collaborations and project ideas, and the stranger the better. Write
 <!-- dyn:revisions -->
 | Rev | Date | Change |
 | :-- | :-- | :-- |
+| `008` | 11 Dec 2026 | Scheduled recalibration. Measured 1,603 events (+105). Unit under test: jury-forge. Field note 2. Fault on the registers link, recovered. |
 | `007` | 09 Dec 2026 | Scheduled recalibration. Measured 1,498 events (+105). Unit under test: rstats-cli. Field note 4. Fault on the state link, recovered. |
 | `006` | 07 Dec 2026 | Scheduled recalibration. Measured 1,393 events (+105). Unit under test: dormant-macos. Field note 12. Fault on the events link, recovered. |
 | `005` | 04 Dec 2026 | Scheduled recalibration. Measured 1,288 events (+0). Unit under test: algorithm-desk. Field note 10. Fault on the registers link, recovered. |
 | `004` | 03 Dec 2026 | Scheduled recalibration. Measured 1,288 events (+0). Unit under test: episode-roulette. Field note 5. Fault on the state link, recovered. |
-| `003` | 30 Nov 2026 | Scheduled recalibration. Measured 1,288 events (+67). Unit under test: works-after-reinstall. Field note 6. Fault on the events link, recovered. |
 <!-- /dyn:revisions -->
 
 <sub>This page rebuilds itself every Monday, Wednesday and Friday. [`scripts/build.mjs`](./scripts/build.mjs) measures public activity, draws the next part and field note, injects a fault, and redraws every panel in both themes. Nothing comes from a third-party image service.</sub>

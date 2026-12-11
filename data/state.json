@@ -1,10 +1,15 @@
 {
-  "rev": 7,
-  "lastUut": "RS-09",
-  "lastNote": 3,
-  "lastFault": 3,
-  "lastTotal": 1498,
+  "rev": 8,
+  "lastUut": "JF-03",
+  "lastNote": 1,
+  "lastFault": 0,
+  "lastTotal": 1603,
   "history": [
+    {
+      "rev": "008",
+      "date": "11 Dec 2026",
+      "summary": "Scheduled recalibration. Measured 1,603 events (+105). Unit under test: jury-forge. Field note 2. Fault on the registers link, recovered."
+    },
     {
       "rev": "007",
       "date": "09 Dec 2026",
