@@ -1,10 +1,15 @@
 {
-  "rev": 8,
-  "lastUut": "JF-03",
-  "lastNote": 1,
-  "lastFault": 0,
-  "lastTotal": 1603,
+  "rev": 9,
+  "lastUut": "RS-09",
+  "lastNote": 8,
+  "lastFault": 1,
+  "lastTotal": 1704,
   "history": [
+    {
+      "rev": "009",
+      "date": "14 Dec 2026",
+      "summary": "Scheduled recalibration. Measured 1,704 events (+101). Unit under test: rstats-cli. Field note 9. Fault on the frames link, recovered."
+    },
     {
       "rev": "008",
       "date": "11 Dec 2026",
