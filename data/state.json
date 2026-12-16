@@ -1,10 +1,15 @@
 {
-  "rev": 9,
-  "lastUut": "RS-09",
-  "lastNote": 8,
-  "lastFault": 1,
-  "lastTotal": 1704,
+  "rev": 10,
+  "lastUut": "DM-06",
+  "lastNote": 5,
+  "lastFault": 0,
+  "lastTotal": 1803,
   "history": [
+    {
+      "rev": "010",
+      "date": "16 Dec 2026",
+      "summary": "Scheduled recalibration. Measured 1,803 events (+99). Unit under test: dormant-macos. Field note 6. Fault on the registers link, recovered."
+    },
     {
       "rev": "009",
       "date": "14 Dec 2026",
