@@ -1,10 +1,15 @@
 {
-  "rev": 10,
-  "lastUut": "DM-06",
-  "lastNote": 5,
-  "lastFault": 0,
-  "lastTotal": 1803,
+  "rev": 11,
+  "lastUut": "GV-08",
+  "lastNote": 2,
+  "lastFault": 1,
+  "lastTotal": 1813,
   "history": [
+    {
+      "rev": "011",
+      "date": "18 Dec 2026",
+      "summary": "Scheduled recalibration. Measured 1,813 events (+10). Unit under test: git-vacuum. Field note 3. Fault on the frames link, recovered."
+    },
     {
       "rev": "010",
       "date": "16 Dec 2026",

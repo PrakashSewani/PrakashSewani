@@ -13,7 +13,7 @@
 
 <p align="center">
 <!-- dyn:stamp -->
-<sub>Part <code>PS-94</code>, revision <code>010</code>, recalibrated 16 Dec 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
+<sub>Part <code>PS-94</code>, revision <code>011</code>, recalibrated 18 Dec 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
 <!-- /dyn:stamp -->
 </p>
 
@@ -52,10 +52,10 @@ Everything in these repos started as a problem I had. None of it is a demo.
 ### On the bench
 
 <!-- dyn:bench -->
-<a href="https://github.com/PrakashSewani/dormant-macos">
+<a href="https://github.com/PrakashSewani/git-vacuum">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/bench-light.svg">
-  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: dormant-macos. Archive and restore local workspaces on macOS without losing a single repo. Beside it, the latest public commits.">
+  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: git-vacuum. Mirror every repository you own or touch, in one command. Beside it, the latest public commits.">
 </picture>
 </a>
 <!-- /dyn:bench -->
@@ -105,11 +105,11 @@ I'm open to collaborations and project ideas, and the stranger the better. Write
 <!-- dyn:revisions -->
 | Rev | Date | Change |
 | :-- | :-- | :-- |
+| `011` | 18 Dec 2026 | Scheduled recalibration. Measured 1,813 events (+10). Unit under test: git-vacuum. Field note 3. Fault on the frames link, recovered. |
 | `010` | 16 Dec 2026 | Scheduled recalibration. Measured 1,803 events (+99). Unit under test: dormant-macos. Field note 6. Fault on the registers link, recovered. |
 | `009` | 14 Dec 2026 | Scheduled recalibration. Measured 1,704 events (+101). Unit under test: rstats-cli. Field note 9. Fault on the frames link, recovered. |
 | `008` | 11 Dec 2026 | Scheduled recalibration. Measured 1,603 events (+105). Unit under test: jury-forge. Field note 2. Fault on the registers link, recovered. |
 | `007` | 09 Dec 2026 | Scheduled recalibration. Measured 1,498 events (+105). Unit under test: rstats-cli. Field note 4. Fault on the state link, recovered. |
-| `006` | 07 Dec 2026 | Scheduled recalibration. Measured 1,393 events (+105). Unit under test: dormant-macos. Field note 12. Fault on the events link, recovered. |
 <!-- /dyn:revisions -->
 
 <sub>This page rebuilds itself every Monday, Wednesday and Friday. [`scripts/build.mjs`](./scripts/build.mjs) measures public activity, draws the next part and field note, injects a fault, and redraws every panel in both themes. Nothing comes from a third-party image service.</sub>
