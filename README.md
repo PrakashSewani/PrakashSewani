@@ -13,7 +13,7 @@
 
 <p align="center">
 <!-- dyn:stamp -->
-<sub>Part <code>PS-94</code>, revision <code>013</code>, recalibrated 23 Dec 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
+<sub>Part <code>PS-94</code>, revision <code>014</code>, recalibrated 25 Dec 2026. Next run on the coming Monday, Wednesday or Friday at 05:23 UTC.</sub>
 <!-- /dyn:stamp -->
 </p>
 
@@ -52,10 +52,10 @@ Everything in these repos started as a problem I had. None of it is a demo.
 ### On the bench
 
 <!-- dyn:bench -->
-<a href="https://github.com/PrakashSewani/veil">
+<a href="https://github.com/PrakashSewani/NexusRelay">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/bench-light.svg">
-  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: veil. Keeps secrets off screen while you stream or share. Beside it, the latest public commits.">
+  <img src="./assets/bench-dark.svg" width="100%" alt="Unit under test: NexusRelay. One API in front of many LLM providers: routing, RBAC, budgets, traces. Beside it, the latest public commits.">
 </picture>
 </a>
 <!-- /dyn:bench -->
@@ -105,11 +105,11 @@ I'm open to collaborations and project ideas, and the stranger the better. Write
 <!-- dyn:revisions -->
 | Rev | Date | Change |
 | :-- | :-- | :-- |
+| `014` | 25 Dec 2026 | Scheduled recalibration. Measured 1,839 events (+22). Unit under test: NexusRelay. Field note 1. Fault on the events link, recovered. |
 | `013` | 23 Dec 2026 | Scheduled recalibration. Measured 1,817 events (-45). Unit under test: veil. Field note 12. Fault on the frames link, recovered. |
 | `012` | 21 Dec 2026 | Scheduled recalibration. Measured 1,862 events (+49). Unit under test: works-after-reinstall. Field note 2. Fault on the registers link, recovered. |
 | `011` | 18 Dec 2026 | Scheduled recalibration. Measured 1,813 events (+10). Unit under test: git-vacuum. Field note 3. Fault on the frames link, recovered. |
 | `010` | 16 Dec 2026 | Scheduled recalibration. Measured 1,803 events (+99). Unit under test: dormant-macos. Field note 6. Fault on the registers link, recovered. |
-| `009` | 14 Dec 2026 | Scheduled recalibration. Measured 1,704 events (+101). Unit under test: rstats-cli. Field note 9. Fault on the frames link, recovered. |
 <!-- /dyn:revisions -->
 
 <sub>This page rebuilds itself every Monday, Wednesday and Friday. [`scripts/build.mjs`](./scripts/build.mjs) measures public activity, draws the next part and field note, injects a fault, and redraws every panel in both themes. Nothing comes from a third-party image service.</sub>
